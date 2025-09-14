@@ -1,2 +1,2 @@
 # toneproof-landing
-Landing page for toneproof stratup.
+Landing page for toneproof startup.
